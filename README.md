@@ -2,9 +2,9 @@
 
 **Multi-Site IT Operations Manager | Retail POS, SQL & Payments | NinjaOne Automation & Applied AI**
 
-> **I don’t memorize the manual.**<br>
-> **I don’t carry every answer.**<br>
-> **I build AI agents that help me ask better questions.**
+> **I don't memorize the manual.**<br>
+> **I don't carry every answer.**<br>
+> **I build agents I trust.**
 
 I’ve spent 18 years in retail IT, from hands-on troubleshooting to leading multi-site support. I use NinjaOne to automate routine checks so my techs can focus on harder problems and stores can keep serving customers. I use AI to help write scripts, challenge assumptions and design tests. I check the results in a lab and review high-impact changes before rollout.
 
