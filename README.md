@@ -1,12 +1,12 @@
 # James Clark
 
-**Multi-Site IT Operations Manager · Production Automation Architect · AI Automation Specialist**
+**Multi-Site IT Operations Manager | Retail POS, SQL & Payments | NinjaOne Automation & Applied AI**
 
-> **I don't memorize the manual.**<br>
-> **I don't carry every answer.**<br>
-> **I build agents I trust.**
+> **I don’t memorize the manual.**<br>
+> **I don’t carry every answer.**<br>
+> **I build AI agents that help me ask better questions.**
 
-18 years of multi-site retail IT leadership across ~300 live locations, paired with test-gated AI automation across 1,400+ mixed Windows 7 through Windows 11 NinjaOne endpoints. Without a traditional coding background, I enforce stricter safety gates than most dev shops: 700+ automated unit and compliance checks, isolated dual-OS labs, and archived rollback snapshots, with zero business-impacting fleet mistakes.
+I’ve spent 18 years in retail IT, from hands-on troubleshooting to leading multi-site support. I use NinjaOne to automate routine checks so my techs can focus on harder problems and stores can keep serving customers. I use AI to help write scripts, challenge assumptions and design tests. I check the results in a lab and review high-impact changes before rollout.
 
 **[Portfolio Website](https://sinisterj12.github.io/) · [LinkedIn](https://www.linkedin.com/in/pctechclark/) · [Email](mailto:pctechclark@gmail.com)**
 
@@ -16,15 +16,15 @@
 
 | Focus | Verified Scale & Result |
 | :--- | :--- |
-| **Fleet Cutover** | ~97% of ~300 retail locations (1,400+ live NinjaOne endpoints) migrated off legacy remote access solo ahead of deadline with **0 forced daytime outages**. |
-| **Net Capacity & Spend** | **280+ net tech hours saved** (420+ manual hours avoided, 7+ FTE weeks net capacity) delivered at **$0 outside contractor or software spend**. |
-| **Self-Healing & SQL Safety** | Nearly **20 continuous monitors** (1,000+ automated preventions, 165+ GB disk recovery) plus fail-closed **SQL Server Express** remediation reclaiming **48+ GB** ahead of the 10 GB database limit. |
-| **Access, JIT & Cost Governance** | Built in-house at **$0 paid add-on spend**: on-demand vendor/customer access approvals, 2-minute least-privilege provisioning, 2-minute automated billing holds, diskless triple-watchdog JIT temporary admin, and **80-90%** cloud backup savings benchmarked across ~200 servers (~700 GB). |
+| **Fleet migration** | I moved hundreds of retail locations to NinjaOne ahead of schedule without forcing daytime outages. |
+| **Team capacity** | Automating routine work gave technicians hundreds of hours back for customer issues. |
+| **SQL Server Express** | I built checks that flag databases approaching capacity while there’s still time to intervene. |
+| **Access and cost control** | I built time-limited access workflows and found ways to reduce recurring backup costs. |
 
 ### Core Capabilities
 
-`NinjaOne Fleet Automation` · `PowerShell (Win7-Win11)` · `SQL Server Express Recovery` · `REST API & OAuth Orchestration` · `Security & Billing Governance` · `Multi-Site Retail/POS Leadership` · `AI-Accelerated Production Engineering` · `Rust & Go Systems Tooling`
+`NinjaOne Fleet Automation` · `PowerShell (Win7-Win11)` · `SQL Server Express Recovery` · `REST API & OAuth Orchestration` · `Security & Access Governance` · `Multi-Site Retail/POS Leadership` · `AI-Assisted Development` · `Rust & Go Systems Tooling`
 
 ---
 
-Full executive portfolio, interactive NinjaOne Control Center blueprint, and 4-Gate promotion standards live at **[sinisterj12.github.io](https://sinisterj12.github.io/)**.
+[Explore the portfolio and interactive NinjaOne examples](https://sinisterj12.github.io/).
